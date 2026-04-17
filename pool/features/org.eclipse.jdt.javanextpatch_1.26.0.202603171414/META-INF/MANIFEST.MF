@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Created-By: 11.0.24 (Eclipse Adoptium)
+
+Name: feature.xml
+SHA-256-Digest: 6TdXjoeZfDnCshtJIMn5V+YEkoBCtuQPOXf/Okm8+nc=
+
+Name: feature.properties
+SHA-256-Digest: qphnXF7w8gJDxGutYF7S2eWDYxDgU7J4BXpA+NOMqP4=
+
+Name: license.html
+SHA-256-Digest: Dv5NbrV590iFepPFp4HDAA9w8zkHSynRW5FCE+FLHVM=
+

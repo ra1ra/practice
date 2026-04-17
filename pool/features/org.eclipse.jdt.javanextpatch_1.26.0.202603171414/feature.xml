@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.eclipse.jdt.javanextpatch"
+      label="%featureName"
+      version="1.26.0.202603171414"
+      provider-name="%providerName">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <requires>
+      <import feature="org.eclipse.jdt" version="3.20.300.v20260226-0420" patch="true"/>
+   </requires>
+
+   <plugin
+         id="org.eclipse.jdt.core"
+         version="3.45.50.v20260317-1325"/>
+
+   <plugin
+         id="org.eclipse.jdt.core.compiler.batch"
+         version="3.45.50.v20260317-1325"/>
+
+   <plugin
+         id="org.eclipse.jdt.ui"
+         version="3.37.50.v20260317-1333"/>
+
+   <plugin
+         id="org.eclipse.jdt.core.manipulation"
+         version="1.24.50.v20260317-1333"/>
+
+<!-- no longer needs changes in beta branches: 
+   <plugin
+         id="org.eclipse.jdt.astview"
+         version="1.7.100.qualifier"/>
+-->
+
+   <plugin
+         id="org.eclipse.jdt.launching"
+         version="3.24.150.v20260317-1331"/>
+
+<!--
+   <plugin
+         id="org.eclipse.jdt.debug"
+         version="3.25.0.qualifier"/>
+-->
+
+</feature>
